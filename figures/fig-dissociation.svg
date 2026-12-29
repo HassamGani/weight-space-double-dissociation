@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 466" width="780" height="466" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5">
+<rect width="780" height="466" fill="#ffffff"/>
+<rect x="195" y="14" width="11" height="11" rx="2" fill="#b83a1b"/>
+<text x="211" y="23.5" fill="#222222" font-size="11">TriviaQA (factual memory, n=200)</text>
+<rect x="462" y="14" width="11" height="11" rx="2" fill="#2b62a0"/>
+<text x="478" y="23.5" fill="#222222" font-size="11">GSM8K (math reasoning, n=150)</text>
+<text x="22" y="56" fill="#222222" font-weight="700" font-size="11.5">Llama-3.1-8B</text>
+<text x="376" y="56" text-anchor="end" fill="#888888" font-size="8.6">-Mem 3.5%M/3.0%H · -Math 1.0%M/2.0%H</text>
+<line x1="102.0" x2="102.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="102.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">0%</text>
+<line x1="158.0" x2="158.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="158.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">25%</text>
+<line x1="214.0" x2="214.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="214.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">50%</text>
+<line x1="270.0" x2="270.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="270.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">75%</text>
+<line x1="326.0" x2="326.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="326.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">100%</text>
+<line x1="102" x2="102" y1="70" y2="212" stroke="#cccccc"/>
+<text x="95" y="87.0" text-anchor="end" fill="#222222" font-weight="600" font-size="9.5">Base</text>
+<rect x="102" y="75.0" width="157.9" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="263.9" y="82.5" fill="#555555" font-size="8.8">70.5%</text>
+<rect x="102" y="85.0" width="180.7" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="286.7" y="92.5" fill="#555555" font-size="8.8">80.7%</text>
+<text x="95" y="114.5" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Memory</text>
+<rect x="102" y="102.5" width="58.2" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="164.2" y="110.0" fill="#555555" font-size="8.8">26.0%</text>
+<rect x="102" y="112.5" width="188.2" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="294.2" y="120.0" fill="#555555" font-size="8.8">84.0%</text>
+<text x="95" y="142.0" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Math</text>
+<rect x="102" y="130.0" width="151.2" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="257.2" y="137.5" fill="#555555" font-size="8.8">67.5%</text>
+<rect x="102" y="140.0" width="16.4" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="122.4" y="147.5" fill="#555555" font-size="8.8">7.3%</text>
+<text x="95" y="169.5" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Mem)</text>
+<rect x="102" y="157.5" width="129.9" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="235.9" y="165.0" fill="#555555" font-size="8.8">58.0%</text>
+<rect x="102" y="167.5" width="150.8" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="256.8" y="175.0" fill="#555555" font-size="8.8">67.3%</text>
+<text x="95" y="197.0" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Math)</text>
+<rect x="102" y="185.0" width="143.4" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="249.4" y="192.5" fill="#555555" font-size="8.8">64.0%</text>
+<rect x="102" y="195.0" width="146.3" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="252.3" y="202.5" fill="#555555" font-size="8.8">65.3%</text>
+<text x="404" y="56" fill="#222222" font-weight="700" font-size="11.5">Qwen2.5-7B</text>
+<text x="758" y="56" text-anchor="end" fill="#888888" font-size="8.6">-Mem 2.0%M/2.0%H · -Math 1.5%M/2.6%H</text>
+<line x1="484.0" x2="484.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="484.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">0%</text>
+<line x1="540.0" x2="540.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="540.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">25%</text>
+<line x1="596.0" x2="596.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="596.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">50%</text>
+<line x1="652.0" x2="652.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="652.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">75%</text>
+<line x1="708.0" x2="708.0" y1="70" y2="212" stroke="#e6e6e6"/>
+<text x="708.0" y="225" text-anchor="middle" fill="#888888" font-size="8.8">100%</text>
+<line x1="484" x2="484" y1="70" y2="212" stroke="#cccccc"/>
+<text x="477" y="87.0" text-anchor="end" fill="#222222" font-weight="600" font-size="9.5">Base</text>
+<rect x="484" y="75.0" width="118.7" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="606.7" y="82.5" fill="#555555" font-size="8.8">53.0%</text>
+<rect x="484" y="85.0" width="207.6" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="695.6" y="92.5" fill="#555555" font-size="8.8">92.7%</text>
+<text x="477" y="114.5" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Memory</text>
+<rect x="484" y="102.5" width="48.2" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="536.2" y="110.0" fill="#555555" font-size="8.8">21.5%</text>
+<rect x="484" y="112.5" width="198.6" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="686.6" y="120.0" fill="#555555" font-size="8.8">88.7%</text>
+<text x="477" y="142.0" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Math</text>
+<rect x="484" y="130.0" width="113.1" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="601.1" y="137.5" fill="#555555" font-size="8.8">50.5%</text>
+<rect x="484" y="140.0" width="11.9" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="499.9" y="147.5" fill="#555555" font-size="8.8">5.3%</text>
+<text x="477" y="169.5" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Mem)</text>
+<rect x="484" y="157.5" width="101.9" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="589.9" y="165.0" fill="#555555" font-size="8.8">45.5%</text>
+<rect x="484" y="167.5" width="159.8" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="647.8" y="175.0" fill="#555555" font-size="8.8">71.3%</text>
+<text x="477" y="197.0" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Math)</text>
+<rect x="484" y="185.0" width="110.9" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="598.9" y="192.5" fill="#555555" font-size="8.8">49.5%</text>
+<rect x="484" y="195.0" width="192.6" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="680.6" y="202.5" fill="#555555" font-size="8.8">86.0%</text>
+<text x="22" y="262" fill="#222222" font-weight="700" font-size="11.5">Qwen2.5-14B</text>
+<text x="376" y="262" text-anchor="end" fill="#888888" font-size="8.6">-Mem 2.5%M/0.0%H · -Math 2.0%M/3.0%H</text>
+<line x1="102.0" x2="102.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="102.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">0%</text>
+<line x1="158.0" x2="158.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="158.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">25%</text>
+<line x1="214.0" x2="214.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="214.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">50%</text>
+<line x1="270.0" x2="270.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="270.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">75%</text>
+<line x1="326.0" x2="326.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="326.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">100%</text>
+<line x1="102" x2="102" y1="276" y2="418" stroke="#cccccc"/>
+<text x="95" y="293.0" text-anchor="end" fill="#222222" font-weight="600" font-size="9.5">Base</text>
+<rect x="102" y="281.0" width="145.6" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="251.6" y="288.5" fill="#555555" font-size="8.8">65.0%</text>
+<rect x="102" y="291.0" width="215.0" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="321.0" y="298.5" fill="#555555" font-size="8.8">96.0%</text>
+<text x="95" y="320.5" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Memory</text>
+<rect x="102" y="308.5" width="88.5" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="194.5" y="316.0" fill="#555555" font-size="8.8">39.5%</text>
+<rect x="102" y="318.5" width="198.6" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="304.6" y="326.0" fill="#555555" font-size="8.8">88.7%</text>
+<text x="95" y="348.0" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Math</text>
+<rect x="102" y="336.0" width="137.8" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="243.8" y="343.5" fill="#555555" font-size="8.8">61.5%</text>
+<rect x="102" y="346.0" width="23.9" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="129.9" y="353.5" fill="#555555" font-size="8.8">10.7%</text>
+<text x="95" y="375.5" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Mem)</text>
+<rect x="102" y="363.5" width="134.4" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="240.4" y="371.0" fill="#555555" font-size="8.8">60.0%</text>
+<rect x="102" y="373.5" width="212.1" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="318.1" y="381.0" fill="#555555" font-size="8.8">94.7%</text>
+<text x="95" y="403.0" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Math)</text>
+<rect x="102" y="391.0" width="144.5" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="250.5" y="398.5" fill="#555555" font-size="8.8">64.5%</text>
+<rect x="102" y="401.0" width="215.0" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="321.0" y="408.5" fill="#555555" font-size="8.8">96.0%</text>
+<text x="404" y="262" fill="#222222" font-weight="700" font-size="11.5">Mistral-7B-v0.3</text>
+<text x="758" y="262" text-anchor="end" fill="#888888" font-size="8.6">-Mem 2.5%M/0.0%H · -Math 0.0%M/5.0%H</text>
+<line x1="484.0" x2="484.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="484.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">0%</text>
+<line x1="540.0" x2="540.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="540.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">25%</text>
+<line x1="596.0" x2="596.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="596.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">50%</text>
+<line x1="652.0" x2="652.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="652.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">75%</text>
+<line x1="708.0" x2="708.0" y1="276" y2="418" stroke="#e6e6e6"/>
+<text x="708.0" y="431" text-anchor="middle" fill="#888888" font-size="8.8">100%</text>
+<line x1="484" x2="484" y1="276" y2="418" stroke="#cccccc"/>
+<text x="477" y="293.0" text-anchor="end" fill="#222222" font-weight="600" font-size="9.5">Base</text>
+<rect x="484" y="281.0" width="157.9" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="645.9" y="288.5" fill="#555555" font-size="8.8">70.5%</text>
+<rect x="484" y="291.0" width="132.9" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="620.9" y="298.5" fill="#555555" font-size="8.8">59.3%</text>
+<text x="477" y="320.5" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Memory</text>
+<rect x="484" y="308.5" width="57.1" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="545.1" y="316.0" fill="#555555" font-size="8.8">25.5%</text>
+<rect x="484" y="318.5" width="107.5" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="595.5" y="326.0" fill="#555555" font-size="8.8">48.0%</text>
+<text x="477" y="348.0" text-anchor="end" fill="#222222" font-weight="700" font-size="9.5">-Math</text>
+<rect x="484" y="336.0" width="154.6" height="8.5" rx="1.5" fill="#b83a1b"/>
+<text x="642.6" y="343.5" fill="#555555" font-size="8.8">69.0%</text>
+<rect x="484" y="346.0" width="11.9" height="8.5" rx="1.5" fill="#2b62a0"/>
+<text x="499.9" y="353.5" fill="#555555" font-size="8.8">5.3%</text>
+<text x="477" y="375.5" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Mem)</text>
+<rect x="484" y="363.5" width="144.5" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="632.5" y="371.0" fill="#555555" font-size="8.8">64.5%</text>
+<rect x="484" y="373.5" width="100.1" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="588.1" y="381.0" fill="#555555" font-size="8.8">44.7%</text>
+<text x="477" y="403.0" text-anchor="end" fill="#888888" font-weight="400" font-size="9.5">Rand(-Math)</text>
+<rect x="484" y="391.0" width="154.6" height="8.5" rx="1.5" fill="#e4a89a"/>
+<text x="642.6" y="398.5" fill="#555555" font-size="8.8">69.0%</text>
+<rect x="484" y="401.0" width="77.7" height="8.5" rx="1.5" fill="#9bb6d6"/>
+<text x="565.7" y="408.5" fill="#555555" font-size="8.8">34.7%</text>
+</svg>
