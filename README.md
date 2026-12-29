@@ -104,11 +104,11 @@ All weight branches, interventions, and 3D layer inspections in this study were 
 ## Citation
 
 ```bibtex
-@misc{2612.doubledissociation,
-  title={Double Dissociation in Weight Space: Separating Memory and Math Inside Frozen LLMs},
-  author={Hassam Gani},
-  year={2026},
-  publisher={alphaXiv},
-  url={https://www.alphaxiv.org/abs/2612.double-dissociation},
+@misc{2612.double-dissociation,
+      title={Double Dissociation in Weight Space: Separating Memory and Math Inside Frozen LLMs},
+      author={Hassam Gani},
+      year={2026},
+      publisher={alphaXiv},
+      url={https://www.alphaxiv.org/abs/2612.double-dissociation},
 }
 ```
