@@ -1,6 +1,6 @@
 # Double Dissociation in Weight Space: Separating Memory and Math Inside Frozen LLMs
 
-**Author:** Hassam Gani (Columbia University)
+**Author:** Hassam Gani
 
 [![Blog](https://img.shields.io/badge/Blog-hassamgani.com-111111)](https://hassamgani.com/blog/double-dissociation)
 [![alphaXiv](https://img.shields.io/badge/alphaXiv-2612.double--dissociation-b83a1b)](https://www.alphaxiv.org/abs/2612.double-dissociation)
